@@ -1,0 +1,1 @@
+## Infrastructure Specification\n* **Location:** Finland (Sovereign Data Center)\n* **Node Type:** Full Node (Great Voyage v4.8.1)\n* **CPU:** Intel Core i7-4790 @ 4.0GHz (Dedicated)\n* **RAM:** 32GB DDR4\n* **Storage:** 4TB NVMe SSD\n* **Network:** 1Gbps Dedicated Uplink

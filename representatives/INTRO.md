@@ -1,0 +1,1 @@
+# NordHelm Capital Group\nNordHelm Capital Group is a premier AI-governed investment infrastructure provider. We operate institutional-grade TRON nodes to power a new era of decentralized sovereign wealth management. Hosted on sovereign European hardware, our node ensures maximum uptime and ultra-low latency for DeFi operations.
