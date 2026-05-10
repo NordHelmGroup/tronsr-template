@@ -1,0 +1,1 @@
+## Community & Rewards\nWe prioritize our voters by distributing **90% of all block rewards daily**. Join NordHelm Capital Group to secure the network and claim your share of the sovereign infrastructure.
